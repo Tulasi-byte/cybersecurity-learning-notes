@@ -237,3 +237,15 @@ ae2b169f21eeb9fa dgram       0      0                0 5ec7a495db700b1e 5ec7a495
 163663e2a8633bbd dgram       0      0                0 e7cd790a82a1432d                0 5e9c60cb76143364
 7bf0c1e8f90285cb dgram       0      0                0 e05e09dc4e98b7bc e05e09dc4e98b7bc                0
 e05e09dc4e98b7bc dgram       0      0  
+@Apollo has the following security appliances in place:
+
+Cisco Integrated Services Router (ISR) 4000. These routers have many capabilities, including traffic filtering, the ability to run an intrusion prevention system (IPS), encryption and VPN capabilities for secure encrypted tunneling.
+
+Cisco’s Firepower 4100 Series is a next generation firewall that has all the capabilities of an ISR router, as well as advanced network management and analytics. It can help you to see what’s happening on the network so that you can detect attacks earlier.
+
+Cisco’s AnyConnect Secure Mobility Client is a VPN system that lets remote workers use a secure encrypted tunnel from their mobile computer to securely connect back to the organization’s network. All Cisco security appliances are equipped with a VPN server and client technology, designed for secure encrypted tunneling.
+
+Cisco’s Advanced Malware Protection (AMP) is installed in next generation Cisco routers, firewalls, IPS devices and web and email security appliances. It can also be installed as software in host computers.
+
+Go back, reset and try again. Remember, there are valuable defender points up for grabs!
+
